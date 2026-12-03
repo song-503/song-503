@@ -16,7 +16,7 @@
 
 ### 프로젝트
 
-**[마음의 소리함](https://github.com/song-503/maum-sori)** · 개인
+**[마음의 소리함](https://github.com/song-503/maum-sori)**
 > 직접 쓴 글을 변조된 목소리로 재생하는 이벤트용 PWA
 
 - 서버 없이 GitHub Pages + Apps Script로 운영 비용 0원
@@ -27,7 +27,7 @@
 
 <br>
 
-**NFC 기반 사내 비품 배부기** · 4인 팀 · 진행 중
+**NFC 기반 사내 비품 배부기**
 > Raspberry Pi로 회전판을 돌려 물품을 배부하는 장치
 
 - 하단 구동부와 모터 제어 담당
@@ -37,7 +37,7 @@
 
 <br>
 
-**택배 탑차 핸즈프리 도어** · 종합설계 · 진행 중
+**택배 탑차 핸즈프리 도어**
 > 웨어러블 인증과 근접 인식으로 열리는 탑차 미닫이 도어
 
 - 국내외 특허·유사 제품 조사 담당
@@ -48,10 +48,25 @@
 
 ### 학습 기록
 
-**[opencv-study](https://github.com/song-503/opencv-study)** — Visual Studio + OpenCV(C++) 영상처리 실습
-단원마다 개념 · 코드 설명 · 실행 결과 · 막힌 점(원인/해결)을 같은 형식으로 기록
+**[opencv-study](https://github.com/song-503/opencv-study)**
+> Visual Studio + OpenCV(C++) 영상처리 실습 기록
+
+- 단원마다 개념 · 코드 설명 · 실행 결과 · 막힌 점(원인/해결)을 같은 형식으로 정리
+- 진도: 개발환경 구축 → Main 코드 구조 분석 → 네거티브 변환 → 모자이크 (진행 예정)
+
+`C++` `OpenCV` `Visual Studio`
 
 ---
 
-📌 정보처리기사 · SQLD 준비 중  
-📫 yeonho0503@naver.com
+### 자격증
+
+| 자격증 | 상태 |
+|---|---|
+| 정보처리기사 | 준비 중 |
+| SQLD | 준비 중 |
+
+---
+
+### Contact
+
+[![Email](https://img.shields.io/badge/Email-yeonho0503@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:yeonho0503@naver.com)
