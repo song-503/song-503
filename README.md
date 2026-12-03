@@ -2,7 +2,7 @@
 
 성결대 정보통신공학과 3학년
 
-**관심 분야**- SW 개발 · 임베디드/하드웨어 제어 · 영상처리
+**관심 분야** SW 개발 · 임베디드/하드웨어 제어 · 영상처리
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
