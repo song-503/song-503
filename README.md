@@ -28,7 +28,7 @@
 
 - 하단 구동부와 모터 제어 담당
 
-`Raspberry Pi` `Python` `엔코더 DC 모터`
+`Raspberry Pi` `Python`
 
 <br>
 
